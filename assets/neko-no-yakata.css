@@ -1,4 +1,7 @@
 .neko-page { --neko-lavender: #c9b9eb; background: #0b0b11; }
+/* Keep the oversized logo image from intercepting taps on nearby navigation. */
+.neko-main-nav .brand-logo { pointer-events: none; }
+.neko-page section[id] { scroll-margin-top: var(--neko-header-offset, 75px); }
 .neko-page a:focus-visible, .neko-page summary:focus-visible { outline: 2px solid var(--neko-lavender); outline-offset: 4px; }
 .neko-hero { overflow: hidden; background: radial-gradient(circle at 75% 40%, rgba(103, 89, 152, .2), transparent 38%), linear-gradient(135deg, #101018, #0b0b11); }
 .neko-hero-inner { min-height: 570px; display: grid; grid-template-columns: 1fr minmax(260px, 400px); gap: 70px; align-items: center; padding-block: 80px; }
@@ -47,6 +50,9 @@
 .neko-policy p { color: #ccc8d2; }
 .neko-back { margin-top: 48px; }
 @media (max-width: 780px) {
+  .neko-main-nav { gap: 16px; }
+  .neko-main-nav .brand { min-height: 44px; }
+  .neko-page section[id] { scroll-margin-top: var(--neko-header-offset, 113px); }
   .neko-hero-inner { min-height: 0; grid-template-columns: 1fr; gap: 35px; padding-block: 65px 75px; }
   .neko-hero-image { max-width: 300px; justify-self: center; }
   .neko-section { padding-block: 72px; }
@@ -54,4 +60,8 @@
   .neko-play-heading, .neko-play-layout { grid-template-columns: 1fr; gap: 25px; }
   .neko-play-heading { margin-bottom: 30px; }
   .neko-key-visual { border-radius: 12px; }
+}
+
+@media (max-width: 360px) {
+  .neko-page section[id] { scroll-margin-top: var(--neko-header-offset, 151px); }
 }

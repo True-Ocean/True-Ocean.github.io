@@ -28,11 +28,21 @@
 </head>
 <body class="neko-page">
   <header class="site-header">
-    <nav class="container nav" aria-label="メインナビゲーション">
+    <nav class="container nav neko-main-nav" aria-label="メインナビゲーション">
       <a class="brand" href="../"><img class="brand-logo" src="../assets/chatnoir-top-banner.png" alt="ChatNoir Studio"></a>
-      <div class="nav-links"><a href="#about">ゲーム紹介</a><a href="#how-to-play">遊び方</a><a href="#faq">よくある質問</a><a href="#support">サポート</a><a href="../">Studio Home</a></div>
+      <div class="nav-links"><a href="#about">ゲーム紹介</a><a href="#how-to-play">遊び方</a><a href="#faq">よくある質問</a><a href="#support">サポート</a></div>
     </nav>
   </header>
+  <script>
+    // Keep anchor targets below the sticky header, including wrapped navigation.
+    const header = document.querySelector(".site-header");
+    const updateHeaderOffset = () => document.body.style.setProperty(
+      "--neko-header-offset", `${Math.max(0, Math.ceil(header.getBoundingClientRect().height) - 2)}px`
+    );
+    updateHeaderOffset();
+    if (window.ResizeObserver) new ResizeObserver(updateHeaderOffset).observe(header);
+    else window.addEventListener("resize", updateHeaderOffset);
+  </script>
   <main>
     <section class="neko-hero" id="about">
       <div class="container neko-hero-inner">
