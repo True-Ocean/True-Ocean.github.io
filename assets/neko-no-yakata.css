@@ -10,6 +10,11 @@
 .neko-page .kicker { color: var(--neko-lavender); }
 .neko-tagline { color: #e9deff; font-size: clamp(1.05rem, 2vw, 1.3rem); }
 .neko-status { display: inline-block; margin-top: 16px; padding: 7px 15px; border: 1px solid rgba(201,185,235,.45); border-radius: 999px; color: #e4daf7; font-size: .8rem; letter-spacing: .06em; }
+.neko-release { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-top: 20px; }
+.neko-release .neko-status { margin-top: 0; }
+.neko-store-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 10px 18px; border-radius: 8px; background: var(--neko-lavender); color: #14101c; font-weight: 700; text-decoration: none; }
+.neko-store-link:hover { background: #e4daf7; }
+.neko-release-note { flex-basis: 100%; margin: 0; color: var(--muted); font-size: .8rem; }
 .neko-hero-image { width: 100%; height: auto; border-radius: 28px; box-shadow: 0 20px 70px rgba(0,0,0,.45); }
 .neko-section { padding-block: 100px; }
 .neko-world { border-top: 1px solid var(--line); background: #111119; }
